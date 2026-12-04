@@ -1,0 +1,14 @@
+Binary of 12 is 0011
+Binary of 36 is 001001
+Binary of 52 is 001011
+Binary of 121 is 1001111
+Binary of 365 is 101101101
+Binary of 789 is 1010100011
+Binary of -2 is 
+Binary of 14 is 0111 time:-10:04:51.001938
+Binary of 141 is 10110001 time:-10:05:13.541857400
+Binary of 32 is 000001 time:-10:07 am
+Binary of 145 is 10001001 time:-10:07 am
+Binary of 25 is 10011 time:-10:08:09 am
+Binary of 24 is 00011 time:-02:39:07 pm
+Binary of 125 is 1011111 time:-12:25:43 pm
